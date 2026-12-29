@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة redis_simple_mq للغة APL
 
 مكتبة simple_mq للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simple_mq`.
